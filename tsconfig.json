@@ -8,6 +8,7 @@
     "module": "es2020",
     "allowJs": false,
     "checkJs": false,
+    "rootDir": "src",
     "outDir": "build",
     "removeComments": true,
     "esModuleInterop": true,
